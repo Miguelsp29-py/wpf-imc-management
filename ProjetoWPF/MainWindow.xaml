@@ -1,0 +1,128 @@
+﻿<Window x:Class="ProjetoWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ProjetoWPF"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+
+    <Viewbox Stretch="Uniform">
+        <Grid Width="800" Height="450">
+
+            <Label Content="CRUD para registro de IMC"
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Top"
+                   Margin="0,65,0,0"
+                   FontWeight="Bold"
+                   FontSize="20"/>
+
+            <StackPanel Width="220"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center">
+
+                <Grid Margin="0,5">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="46"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Label Content="ID:"
+                           Grid.Column="0"
+                           VerticalAlignment="Center"
+                           HorizontalContentAlignment="Right"/>
+
+                    <TextBox x:Name="Id"
+                             Grid.Column="1"/>
+                </Grid>
+
+                <Grid Margin="0,5">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="46"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Label Content="Nome:"
+                           Grid.Column="0"
+                           VerticalAlignment="Center"
+                           HorizontalContentAlignment="Right"/>
+
+                    <TextBox x:Name="Nome"
+                             Grid.Column="1"/>
+                </Grid>
+
+                <Grid Margin="0,5">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="46"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Label Content="Peso:"
+                           Grid.Column="0"
+                           VerticalAlignment="Center"
+                           HorizontalContentAlignment="Right"/>
+
+                    <TextBox x:Name="Peso"
+                             Grid.Column="1"/>
+                </Grid>
+
+                <Grid Margin="0,5">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="46"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Label Content="Altura:"
+                           Grid.Column="0"
+                           VerticalAlignment="Center"
+                           HorizontalContentAlignment="Right"/>
+
+                    <TextBox x:Name="Altura"
+                             Grid.Column="1"/>
+                </Grid>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Bottom"
+                        Margin="0,0,0,42">
+
+                <Button x:Name="Cadastrar"
+                        Content="(1) Cadastrar"
+                        Width="86"
+                        Height="28"
+                        Margin="3"
+                        Click="Cadastrar_Click"/>
+
+                <Button x:Name="Consultar"
+                        Content="(2) Consultar"
+                        Width="86"
+                        Height="28"
+                        Margin="3"
+                        Click="Consultar_Click"/>
+
+                <Button x:Name="Alterar"
+                        Content="(3) Alterar"
+                        Width="76"
+                        Height="28"
+                        Margin="3"
+                        Click="Alterar_Click"/>
+
+                <Button x:Name="Excluir"
+                        Content="(4) Excluir"
+                        Width="76"
+                        Height="28"
+                        Margin="3"
+                        Click="Excluir_Click"/>
+
+                <Button x:Name="Relatório"
+                        Content="(5) Relatório"
+                        Width="82"
+                        Height="28"
+                        Margin="3"
+                        Click="Relatório_Click"/>
+
+            </StackPanel>
+        </Grid>
+    </Viewbox>
+</Window>

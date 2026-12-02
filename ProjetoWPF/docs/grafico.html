@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang='pt-BR'>
+<head>
+    <meta charset='UTF-8'>
+    <title>Gráfico de IMC</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+    </style>
+    <script src='https://cdn.plot.ly/plotly-2.27.0.min.js'></script>
+</head>
+<body>
+    <center>
+        <div id='myDiv' style='width: 500px; height: 500px;'>
+            Pesquisa de Indice de Massa Corporal
+        </div>
+    </center>
+    <script>
+        var data = [{
+            type: 'scatterpolar',
+            r: [22.86],
+            theta: ['Saudável'],
+            fill: 'toself'
+        }];
+        var layout = {
+            polar: {
+                radialaxis: {
+                    visible: true,
+                    range: [0, 50]
+                }
+            },
+            showlegend: false
+        };
+        Plotly.newPlot('myDiv', data, layout);
+    </script>
+</body>
+</html>

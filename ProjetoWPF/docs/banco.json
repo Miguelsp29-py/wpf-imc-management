@@ -1,0 +1,10 @@
+[
+    {
+       "Id": 1,
+       "Nome": "joao",
+       "Peso (Kg)": 70,
+       "Altura (m)": 1.75,
+       "IMC": 22.86,
+       "Classificação": "Saudável"
+    }
+]
